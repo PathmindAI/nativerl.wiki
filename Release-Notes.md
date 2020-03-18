@@ -1,1 +1,1 @@
-Welcome to the nativerl wiki!
+New changes in each release of NativeRL
