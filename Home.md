@@ -1,2 +1,4 @@
-# Release Notes
-[Version 1.0.0](https://github.com/SkymindIO/nativerl/wiki/Release-Notes#highlights---100-release)
+# NativeRL
+
+- [Notes about PBT CPU configuration](https://github.com/SkymindIO/nativerl/wiki/PBT-CPU-configuration) - 
+Why they're set the way they are
