@@ -1,7 +1,7 @@
 # Getting Started
-- Introduction
-- Building NativeRL
-- Installation NativeRL
+1. Overview of NativeRL Repository
+2. [Building NativeRL](https://github.com/PathmindAI/nativerl/wiki/Building-NativeRL)
+3. Installation NativeRL
 
 # Training Configuration
 - Observations
