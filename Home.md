@@ -25,9 +25,9 @@
 - [Reproducing Errors](https://github.com/PathmindAI/nativerl/wiki/Reproducing-AnyLogic-Engine-Errors)
 
 # Advanced
-- Continuous Actions
-- Mixed Tuple Actions
-- Action Masking
+- [Continuous Actions](https://github.com/PathmindAI/nativerl/wiki/Continuous-Action-Spaces)
+- [Mixed Tuple Actions](https://github.com/PathmindAI/nativerl/wiki/Mixed-Tuple-Action-Spaces)
+- [Action Masking](https://github.com/PathmindAI/nativerl/wiki/Action-Masking)
 - Multiple RL Agents
 - Skip Condition
 
