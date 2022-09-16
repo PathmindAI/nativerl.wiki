@@ -32,7 +32,7 @@
 - [Skip Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Skip%22-Condition)
 
 # Tutorials
-- Simple Toy Model
+- [Introductory Tutorial](https://github.com/PathmindAI/nativerl/wiki/Introductory-Tutorial)
 
 
 
