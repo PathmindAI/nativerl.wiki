@@ -11,6 +11,6 @@ Move the following simulation files to your work directory.
 * database folder (if any)
 * gis files (if any)
 
-##Step 3
+## Step 3
 
 Follow the [run commands]() article to start training. You will need to repeat these steps each time you export your AnyLogic simulation.
