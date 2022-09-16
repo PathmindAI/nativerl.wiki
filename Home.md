@@ -20,9 +20,9 @@
 
 # Inference
 - [Export a policy](https://github.com/PathmindAI/nativerl/wiki/How-to-Export-a-Policy)
-- Running RL Policies
-- Validate Training Result
-- Reproducing Errors
+- [Running RL Policies](https://github.com/PathmindAI/nativerl/wiki/Running-RL-Policies-Back-in-AnyLogic)
+- [Validate Training Result](https://github.com/PathmindAI/nativerl/wiki/Validate-Trained-Policy)
+- [Reproducing Errors](https://github.com/PathmindAI/nativerl/wiki/Reproducing-AnyLogic-Engine-Errors)
 
 # Advanced
 - Continuous Actions
