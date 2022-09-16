@@ -5,8 +5,8 @@ The NativeRL repository contains a lot of legacy code that is no longer used. Yo
 
 To workflow to get started is basically three steps:
 
-1. (Build NativeRL)[https://github.com/PathmindAI/nativerl/wiki/Building-NativeRL]
-2. (Install NativeRL locally)[https://github.com/PathmindAI/nativerl/wiki/Installation-NativeRL]
+1. [Build NativeRL](https://github.com/PathmindAI/nativerl/wiki/Building-NativeRL)
+2. [Install NativeRL locally](https://github.com/PathmindAI/nativerl/wiki/Installation-NativeRL)
 3. Train an RL policy
 
 At the moment, it's a painful procedure to get everything up and running. But once you do, you will find it quite easy to begin and scale up RL training. If you need help, please reach out.
