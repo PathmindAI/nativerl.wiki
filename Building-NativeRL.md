@@ -28,9 +28,15 @@ Assuming that you are building NativeRL via Docker, follow the commands below.
 `pip install fire`
 
 ### Build NativeRL
+
+Run the command below and pluck out "nativerl-1.8.1-SNAPSHOT-bin.zip" from the "target" folder (from "nativerl" folder).
+
 `mvn clean install -Djavacpp.platform.custom -Djavacpp.platform.linux-x86_64 -Djavacpp.platform.macosx-x86_64 -Djavacpp.platform.windows-x86_64`
 
 ### Build Conda Environment
+
+This will generate a file called "rllibpack.tar.gz". Pluck out this file too as you will need it later.
+
 `conda pack -o rllibpack.tar.gz`
 
 ### Save Docker Image For Future Use
