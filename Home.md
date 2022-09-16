@@ -4,8 +4,8 @@
 3. [Installation NativeRL](https://github.com/PathmindAI/nativerl/wiki/Installation-NativeRL)
 
 # Training Configuration
-- Observations
-- Action Space
+- [Build Observation Space](https://github.com/PathmindAI/nativerl/wiki/Build-Observation-Space)
+- [Build Action Space](https://github.com/PathmindAI/nativerl/wiki/Build-Action-Space)
 - Triggering Actions
 - Done Condition
 - Metrics/Rewards
