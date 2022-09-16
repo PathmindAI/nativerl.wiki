@@ -8,8 +8,8 @@
 - [Build Action Space](https://github.com/PathmindAI/nativerl/wiki/Build-Action-Space)
 - [Triggering Actions](https://github.com/PathmindAI/nativerl/wiki/Triggering-Actions)
 - [Define "Done" Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Done%22-Condition)
-- Metrics/Rewards
-- Debug Mode
+- [Define Metrics (i.e. Rewards)](https://github.com/PathmindAI/nativerl/wiki/Define-Metrics)
+- [Debug Mode](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode)
 - Confirmation
 
 # Training Execution
