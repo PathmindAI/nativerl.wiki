@@ -10,7 +10,7 @@
 - [Define "Done" Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Done%22-Condition)
 - [Define Metrics (i.e. Rewards)](https://github.com/PathmindAI/nativerl/wiki/Define-Metrics)
 - [Debug Mode](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode)
-- Confirmation
+- [Confirmation](https://github.com/PathmindAI/nativerl/wiki/Confirm-Simulations-Are-Working-in-AnyLogic)
 
 # Training Execution
 - Export AnyLogic Simulution
