@@ -19,7 +19,7 @@
 - [Confirmation](https://github.com/PathmindAI/nativerl/wiki/Confirm-Simulations-Are-Working-in-AnyLogic)
 
 # Inference
-- Export a policy
+- [Export a policy](https://github.com/PathmindAI/nativerl/wiki/How-to-Export-a-Policy)
 - Running RL Policies
 - Validate Training Result
 - Reproducing Errors
