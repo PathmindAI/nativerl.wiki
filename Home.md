@@ -6,8 +6,8 @@
 # Training Configuration
 - [Build Observation Space](https://github.com/PathmindAI/nativerl/wiki/Build-Observation-Space)
 - [Build Action Space](https://github.com/PathmindAI/nativerl/wiki/Build-Action-Space)
-- Triggering Actions
-- Done Condition
+- [Triggering Actions](https://github.com/PathmindAI/nativerl/wiki/Triggering-Actions)
+- [Define "Done" Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Done%22-Condition)
 - Metrics/Rewards
 - Debug Mode
 - Confirmation
