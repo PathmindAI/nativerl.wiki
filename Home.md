@@ -28,8 +28,8 @@
 - [Continuous Actions](https://github.com/PathmindAI/nativerl/wiki/Continuous-Action-Spaces)
 - [Mixed Tuple Actions](https://github.com/PathmindAI/nativerl/wiki/Mixed-Tuple-Action-Spaces)
 - [Action Masking](https://github.com/PathmindAI/nativerl/wiki/Action-Masking)
-- Multiple RL Agents
-- Skip Condition
+- [Multiple RL Agents](https://github.com/PathmindAI/nativerl/wiki/Using-Multiple-RL-Agents)
+- [Skip Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Skip%22-Condition)
 
 # Tutorials
 - Simple Toy Model
