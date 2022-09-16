@@ -33,13 +33,3 @@
 
 # Tutorials
 - [Introductory Tutorial](https://github.com/PathmindAI/nativerl/wiki/Introductory-Tutorial)
-
-
-
-
-
-
-
-
-- [Notes about PBT CPU configuration](https://github.com/SkymindIO/nativerl/wiki/PBT-CPU-configuration) - 
-Why they're set the way they are
