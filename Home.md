@@ -13,7 +13,7 @@
 - [Build Observation Space](https://github.com/PathmindAI/nativerl/wiki/Build-Observation-Space)
 - [Build Action Space](https://github.com/PathmindAI/nativerl/wiki/Build-Action-Space)
 - [Triggering Actions](https://github.com/PathmindAI/nativerl/wiki/Triggering-Actions)
-- [Define Done Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Done%22-Condition)
+- [Define Done Condition](https://github.com/PathmindAI/nativerl/wiki/Define-Done-Condition)
 - [Define Metrics (i.e. Rewards)](https://github.com/PathmindAI/nativerl/wiki/Define-Metrics)
 - [Debug Mode](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode)
 - [Confirmation](https://github.com/PathmindAI/nativerl/wiki/Confirm-Simulations-Are-Working-in-AnyLogic)
@@ -29,7 +29,7 @@
 - [Mixed Tuple Actions](https://github.com/PathmindAI/nativerl/wiki/Mixed-Tuple-Action-Spaces)
 - [Action Masking](https://github.com/PathmindAI/nativerl/wiki/Action-Masking)
 - [Multiple RL Agents](https://github.com/PathmindAI/nativerl/wiki/Using-Multiple-RL-Agents)
-- [Skip Condition](https://github.com/PathmindAI/nativerl/wiki/Define-%22Skip%22-Condition)
+- [Skip Condition](https://github.com/PathmindAI/nativerl/wiki/Define-Skip-Condition)
 
 # Tutorials
 - [Introductory Tutorial](https://github.com/PathmindAI/nativerl/wiki/Introductory-Tutorial)
