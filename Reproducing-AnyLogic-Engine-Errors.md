@@ -2,18 +2,30 @@ During policy training, the AnyLogic engine may return an error, causing trainin
 
 To fix the problem, try to reproduce the error back in AnyLogic.
 
-Step 1: Create a brand new CustomExperiment.
+## Step 1 
 
-Step 2: Add a for loop to the prefilled CustomExperiment code to test every seed.
+Create a brand new CustomExperiment.
 
-Make sure you also print the seed after each loop (traceln(seed);).
+![reproducing-errors](images/inference/reproducing_errors_0.png)
 
-In most cases, testing seeds 0 - 10,000 is enough to find the error. However, if no errors are uncovered, try testing 100,000 seeds for(int seed = 0; seed < 100000; seed++).
+## Step 2 
 
-Step 3: Run the CustomExperiment.
+Add a `for loop` to the prefilled CustomExperiment code to test every seed. Make sure you also print the seed after each loop (`traceln(seed);`).
 
-Once an error appears, check your AnyLogic console to see which seed caused the problem.
+![reproducing-errors](images/inference/reproducing_errors_1.png)
 
-Step 4: In your Simulation Experiment, set the seed to the value found in Step 3 and run the simulation.
+In most cases, testing seeds 0 - 10,000 is enough to find the error. However, if no errors are uncovered, try testing 100,000 seeds `for(int seed = 0; seed < 100000; seed++)`.
+
+## Step 3 
+
+Run the CustomExperiment. Once an error appears, check your AnyLogic console to see which seed caused the problem.
+
+![reproducing-errors](images/inference/reproducing_errors_2.png)
+
+`Step 4` 
+
+In your Simulation Experiment, set the seed to the value found in Step 3 and run the simulation.
+
+![reproducing-errors](images/inference/reproducing_errors_3.png)
 
 This should allow you to reproduce the error.
