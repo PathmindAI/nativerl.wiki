@@ -2,19 +2,21 @@ In multi-agent configurations, Pathmind will always return an action for all age
 
 To work around this problem, you will need to define a "skip" condition. This allows you to skip certain agents if they do not meet certain criteria.
 
-## Step 1: Set the Number of Agents > 1
+## Step 1
 
-Doing this will reveal a new field in the Pathmind Helper called "Skip".
+Set the Number of Agents > 1. Doing this will reveal a new field in the Pathmind Helper called "Skip".
 
-[screenshot]
+![skip_condition](images/advanced/skip_condition.png)
 
-## Step 2: Define your skip condition
+## Step 2 
 
-The skip condition must return true (skip) or false (do not skip).
+Define your skip condition. The skip condition must return `true` (skip) or `false` (do not skip).
 
-Consider a scenario in which a delivery truck only needs to know it's next destination after arrival. In the screenshot above, a truck is skipped if it is currently in transit.
+Consider a scenario in which a delivery truck only needs to know its next destination after arrival. In the screenshot above, a truck is skipped if it is currently in transit.
 
-## Step 3: Check [debug mode]() to confirm that your skip condition is properly set up.
+## Step 3 
+
+Check [debug mode](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode) to confirm that your skip condition is properly set up.
 
 Notice that the console output now contains "skip". Check to make sure skip is returning true or false correctly for each agent.
 

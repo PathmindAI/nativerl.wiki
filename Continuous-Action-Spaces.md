@@ -2,13 +2,16 @@ Many use cases require a continuous action space. For example, if decision point
 
 ## Step 1
 
-In the "Actions" field within the Pathmind Helper properties, define your action space as continuous by using the @Continuous annotation.
+In the "Actions" field within the Pathmind Helper properties, define your action space as continuous by using the `@Continuous` annotation.
 
-@Continuous defines your action space as continuous.
+![continuous_actions](images/advanced/continuous_actions.png)
 
-low and high defines the range of values. In the screenshot above, it's been set to low = 0 and high = 360 which correspond with a knob being able to turn 360 degrees.
+**@Continuous** defines your action space as continuous.
 
-shape indicates the total number of decision points in your model. For example, if your simulation contains three knobs, then you would set shape = 3.
+**low** and **high** defines the range of values. In the screenshot above, it's been set to `low = 0` and `high = 360` which correspond with a knob being able to turn 360 degrees.
+
+**shape** indicates the total number of decision points in your model. For example, if your simulation contains three knobs, then you would set `shape = 3`.
 
 ## Step 2 
-Update your doAction function to accept continuous actions. Please revisit [this article]() for instructions on how to do that.
+
+Update your `doAction` function to accept continuous actions. Please revisit [this article](https://github.com/PathmindAI/nativerl/wiki/Build-Action-Space) for instructions on how to do that.
