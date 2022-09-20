@@ -2,7 +2,7 @@ Metrics are the building blocks for the reward function. Metrics can embody impo
 
 ## Step 1 
 
-Open the Pathmind Helper properties and locate the Metrics field.
+Open the Pathmind Helper properties and locate the `Metrics` field.
 
 ![metrics](images/training_configuration/define_metrics.png)
 
