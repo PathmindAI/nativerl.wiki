@@ -11,6 +11,8 @@ Move the following simulation files to your work directory.
 * database folder (if any)
 * gis files (if any)
 
+![anylogic_export](images/anylogic_export.png)
+
 ## Step 3
 
-Follow the [run commands]() article to start training. You will need to repeat these steps each time you export your AnyLogic simulation.
+Follow the [run commands](https://github.com/PathmindAI/nativerl/wiki/Run-Commands) article to start training. You will need to repeat these steps each time you export your AnyLogic simulation.
