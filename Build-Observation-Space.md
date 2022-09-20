@@ -2,11 +2,16 @@ An observation space provides information about the current state of the environ
 
 There are many ways to construct your observation space in AnyLogic. Below is a simple case for the purpose of demonstration.
 
-Step 1 - Open the Pathmind Helper properties and locate the "Observations" field.
+## Step 1
 
-[Add screenshot later]
+Open the Pathmind Helper properties and locate the "Observations" field.
 
-Step 2 - Define your observations.
+![build_observation_space](images/training_configuration/build_observation_space.png)
+
+## Step 2 
+
+Define your observations.
+
 ```
 class Observations {
 	double observation_0 = obs0;
@@ -15,6 +20,6 @@ class Observations {
 }
 ```
 
-This should output an array that looks something like: [0.0, 0.0, 0.0, 0.0].  The values 0.0  are just placeholders; in actuality, they will contain varied values from your observations.
+This should output an array that looks something like: `[0.0, 0.0, 0.0, 0.0]`.  The values 0.0  are just placeholders; in actuality, they will contain varied values from your observations.
 
-Finally, you can inspect your observations by following the instructions [here]().
+Finally, you can audit your observations by following the instructions [here](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode).
