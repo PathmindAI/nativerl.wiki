@@ -8,12 +8,14 @@ Run the following command inside your PPO folder.
 tensorboard --logdir='.'
 ```
 
-You will be given a URL if all works as expected. Ignore the warnings.
+![using_tensorboard_0](images/using_tensorboard_0.png)
 
-[screenshot]
+![using_tensorboard_0](images/using_tensorboard_1.png)
+
+Next, navigate to the Tensorboard URL to load Tensorboard.
 
 ## Step 2
 
-Now locate the reward mean graph. This is equivalent to the one that was provided by Pathmind. It will take time to learn all these graphs but there are many great resources on Google that explain how to interpret each of them.
+Now locate the reward mean graph to track training progress. There are many other graphs but it will take time to learn everything. You will need to Google around to learn how to interpret each of them.
 
-[screenshot]
+![using_tensorboard_0](images/using_tensorboard_2.png)

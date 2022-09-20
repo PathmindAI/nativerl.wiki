@@ -1,9 +1,14 @@
-The reward function is configured using the snippet below from the [run commands](). You will need to reset this for each training.
+The reward function is set using the environment variable below (see [run commands](https://github.com/PathmindAI/nativerl/wiki/Run-Commands)). 
 
 ```
-export REWARD_TERMS_SNIPPET='rewardTermsRaw[0] = after.goalReached - 0.1;'
+export REWARD_TERMS_SNIPPET='rewardTermsRaw[0] = after.goalReached - before.goalReached;'
 ```
 
-[screenshot]
+![setting_reward_function](images/setting_reward_function.png)
 
-As you can see, it can be tedious to write complex reward functions using this interface. Unfortunately, this is the only option with NativeRL.
+Please keep the following in mind:
+1. You will need to set this manually for each training.
+2. You may utilize [Java math classes](https://docs.oracle.com/javase/8/docs/api/java/lang/Math.html) in the reward function.
+3. You can also stack rewards (e.g. multiple reward variables) as you wish.
+
+As you can see, it can be tedious to write complex reward functions using this interface. Unfortunately, this is the only option with NativeRL at the moment.
