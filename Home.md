@@ -11,7 +11,7 @@
 - [Define Done Condition](https://github.com/PathmindAI/nativerl/wiki/Define-Done-Condition)
 - [Define Metrics (i.e. Rewards)](https://github.com/PathmindAI/nativerl/wiki/Define-Metrics)
 - [Debug Mode](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode)
-- [Confirmation](https://github.com/PathmindAI/nativerl/wiki/Confirm-Simulations-Are-Working-in-AnyLogic)
+- [Confirm Simulation Is Working](https://github.com/PathmindAI/nativerl/wiki/Confirm-Simulations-Are-Working-in-AnyLogic)
 
 # Training an RL Policy
 - [Export AnyLogic Simulution](https://github.com/PathmindAI/nativerl/wiki/Export-AnyLogic-Simulation-For-Training)
