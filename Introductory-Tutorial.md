@@ -1,4 +1,4 @@
-Introductory Model Overview
+# Introductory Model Overview
 
 The introductory model features a state chart in a simple stochastic, or random, environment. Within the chart is a final goal, as well as Start and Intermediate states.
 
