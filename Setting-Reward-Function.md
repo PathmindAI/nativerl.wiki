@@ -4,7 +4,7 @@ The reward function is set using the environment variable below (see [run comman
 export REWARD_TERMS_SNIPPET='rewardTermsRaw[0] = after.goalReached - before.goalReached;'
 ```
 
-![setting_reward_function](images/setting_reward_function.png)
+![setting_reward_function](images/training/setting_reward_function.png)
 
 Please keep the following in mind:
 1. You will need to set this manually for each training.

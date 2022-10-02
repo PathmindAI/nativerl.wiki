@@ -11,7 +11,7 @@ Drag and drop the following AnyLogic simulation files to your `work` directory.
 * database folder (if any)
 * gis files (if any)
 
-![anylogic_export](images/anylogic_export.png)
+![anylogic_export](images/training/anylogic_export.png)
 
 ## Step 3
 
