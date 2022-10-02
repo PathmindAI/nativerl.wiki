@@ -1,15 +1,20 @@
+It should take about an hour or two to build the NativeRL library. Please follow the instructions below exactly to get started. If there are any issues, feel free to submit a Github issue.
+
 ## Required Software
 * A Linux distribution. I'm currently using Rocky Linux which works fine.
 * A Docker environment if you don’t have a Linux machine.
 
 ## Commands
 
-Assuming that you are building NativeRL via Docker, follow the commands below.
+Assuming that you are building NativeRL via Docker, follow the commands below exactly.
 
 ### 1. Create Docker Image
 `docker pull rockylinux`
 
-### 2. Mount NativeRL repository
+### 2. Mount the NativeRL directory
+
+Clone the NativeRL Github repository and mount it to your Docker container. Make sure to replace the path below with the path to your local NativeRL directory.
+
 `docker run -v /User/usename/Documents/Github/nativerl:/nativerl -it rockylinux:latest`
 
 ### 3. Install Dependencies
@@ -29,7 +34,7 @@ Assuming that you are building NativeRL via Docker, follow the commands below.
 
 ### 6. Build NativeRL
 
-Run the command below and pluck out "nativerl-1.8.1-SNAPSHOT-bin.zip" from the "target" folder (from "nativerl" folder).
+Run the command below and pluck out "nativerl-1.8.1-SNAPSHOT-bin.zip" from the "target" folder (should be in your "nativerl" folder).
 
 `mvn clean install -Djavacpp.platform.custom -Djavacpp.platform.linux-x86_64 -Djavacpp.platform.macosx-x86_64 -Djavacpp.platform.windows-x86_64`
 
