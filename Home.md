@@ -3,13 +3,7 @@
 2. [Building NativeRL](https://github.com/PathmindAI/nativerl/wiki/Building-NativeRL)
 3. [Installation NativeRL](https://github.com/PathmindAI/nativerl/wiki/Installation-NativeRL)
 
-# Executing Training
-- [Export AnyLogic Simulution](https://github.com/PathmindAI/nativerl/wiki/Export-AnyLogic-Simulation-For-Training)
-- [Run Commands](https://github.com/PathmindAI/nativerl/wiki/Run-Commands)
-- [Reward Function](https://github.com/PathmindAI/nativerl/wiki/Setting-Reward-Function)
-- [Using Tensorboard](https://github.com/PathmindAI/nativerl/wiki/Using-Tensorboard-to-Inspect-Training-Results)
-
-# Training Configuration
+# Configuring Your Simulation For RL Training
 - [Build Observation Space](https://github.com/PathmindAI/nativerl/wiki/Build-Observation-Space)
 - [Build Action Space](https://github.com/PathmindAI/nativerl/wiki/Build-Action-Space)
 - [Triggering Actions](https://github.com/PathmindAI/nativerl/wiki/Triggering-Actions)
@@ -17,6 +11,12 @@
 - [Define Metrics (i.e. Rewards)](https://github.com/PathmindAI/nativerl/wiki/Define-Metrics)
 - [Debug Mode](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode)
 - [Confirmation](https://github.com/PathmindAI/nativerl/wiki/Confirm-Simulations-Are-Working-in-AnyLogic)
+
+# Training an RL Policy
+- [Export AnyLogic Simulution](https://github.com/PathmindAI/nativerl/wiki/Export-AnyLogic-Simulation-For-Training)
+- [Run Commands](https://github.com/PathmindAI/nativerl/wiki/Run-Commands)
+- [Reward Function](https://github.com/PathmindAI/nativerl/wiki/Setting-Reward-Function)
+- [Using Tensorboard](https://github.com/PathmindAI/nativerl/wiki/Using-Tensorboard-to-Inspect-Training-Results)
 
 # Inference
 - [Export a policy](https://github.com/PathmindAI/nativerl/wiki/How-to-Export-a-Policy)
