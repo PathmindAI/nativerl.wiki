@@ -13,9 +13,9 @@ The Pathmind Helper is an AnyLogic palette item that enables you to apply reinfo
 
 Add the PathmindHelper.jar as an AnyLogic palette item. Instructions [here](https://fast.wistia.net/embed/iframe/zujiq74yfe). 
 
-Step 3:  Drag and drop the Pathmind Helper palette item into your top-level agent (typically "Main", which is the AnyLogic default)*. 
+Step 3:  Drag and drop the Pathmind Helper palette item into your top-level agent (typically "Main", which is the AnyLogic default). 
 
-** *[IMPORTANT] There can only be a single instance of type Pathmind Helper per AnyLogic model. Adding more than one will result in an error.**
+**[IMPORTANT] There can only be a single instance of type Pathmind Helper per AnyLogic model. Adding more than one will result in an error.**
 
 ## Pathmind Helper Properties
 
