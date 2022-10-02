@@ -23,13 +23,15 @@ Click on the Pathmind Helper to view its properties.
 
 **Top-Level Properties**
 
+![pathmind_helper_0](images/pathmind_helper_0.png)
+
 **Enabled**
 
 Enable or disable the PathmindHelper. This option is commonly used to disable PathmindHelper when switching between a heuristic and RL.
 
 **Debug Mode**
 
-A toggle to print simulation data passed to Pathmind Helper. This is helpful for [auditing purposes]().
+A toggle to print simulation data passed to Pathmind Helper. This is helpful for [auditing purposes](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode).
 
 **Mode**
 
@@ -42,6 +44,8 @@ A toggle to print simulation data passed to Pathmind Helper. This is helpful for
  
 ## Reinforcement Learning Values
 
+![pathmind_helper_1](images/pathmind_helper_1.png)
+
 **Number of Controlled Agents** is defined as the total number of controlled agents in your simulation.
 
 **Observations** should contain anything that is relevant for an agent to make an informed decision.
@@ -51,5 +55,7 @@ A toggle to print simulation data passed to Pathmind Helper. This is helpful for
 **Actions** are a list of all possible actions that an agent can perform. 
 
 ## Event Trigger 
+
+![pathmind_helper_2](images/pathmind_helper_2.png)
 
 The event trigger tells an agent when it should execute an action. The event trigger must return true (execute action) or false (do not execute action).

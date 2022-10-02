@@ -1,5 +1,7 @@
 ## Introductory Model Overview
 
+To get started, first download the tutorial files [here](https://www.dropbox.com/sh/wghe57u27660iqb/AAC3fNaMDVJBH7V254q8z5cda?dl=0).
+
 The introductory model features a state chart in a simple stochastic, or random, environment. Within the chart is a final goal, as well as Start and Intermediate states.
 
 ![ssm_0](images/tutorial/ssm_0.png)
