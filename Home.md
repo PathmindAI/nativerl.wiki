@@ -2,7 +2,8 @@
 1. [Overview of NativeRL Repository](https://github.com/PathmindAI/nativerl/wiki/Overview-of-NativeRL-Repository)
 2. [Building NativeRL](https://github.com/PathmindAI/nativerl/wiki/Building-NativeRL)
 3. [Installation NativeRL](https://github.com/PathmindAI/nativerl/wiki/Installation-NativeRL)
-4. [Configuring Your AnyLogic Simulation for RL](https://github.com/PathmindAI/nativerl/wiki/Configuring-NativeRL-in-Your-AnyLogic-Simulation)
+4. [Install Pathmind Helper](https://github.com/PathmindAI/nativerl/wiki/Adding-PathmindHelper-to-AnyLogic)
+5. [Configuring Your AnyLogic Simulation for RL](https://github.com/PathmindAI/nativerl/wiki/Configuring-NativeRL-in-Your-AnyLogic-Simulation)
 
 # Configuring Your Simulation For RL Training
 - [Build Observation Space](https://github.com/PathmindAI/nativerl/wiki/Build-Observation-Space)
