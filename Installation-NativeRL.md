@@ -37,4 +37,4 @@ If all works correct, you should see the below.
 
 ![installation_1](images/installation_1.png)
 
-Inside the `work` folder, you should see a bunch of files and folders. Just ignore those for now.
+Inside the `work` folder, you should see a bunch of files and folders. This means everything worked correctly so just ignore those files for now.

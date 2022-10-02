@@ -2,6 +2,8 @@
 
 The starting point for all reinforcement learning experiments is your AnyLogic simulation. It must be framed in a way that is conducive to reinforcement learning.
 
+![anylogic_0](images/training_configuration/anylogic_0.png)
+
 # Core Components
 
 ## Episodes
@@ -25,9 +27,13 @@ There are commonly two ways to trigger steps (i.e. actions):
 
 **1. Cyclic Steps**
 
+![anylogic_1](images/training_configuration/anylogic_1.png)
+
 A cyclic step is set to occur at a specified rate of time. In the above, an action is triggered once per second.
 
 **2. Conditional Steps**
+
+![anylogic_2](images/training_configuration/anylogic_2.png)
 
 Conditional steps only occur when a condition is met; e.g. only trigger an action whenever an agent is idle.
 
@@ -35,9 +41,11 @@ Conditional steps only occur when a condition is met; e.g. only trigger an actio
 
 In order to learn, a reinforcement learning algorithm will replay the same "episode" (which you had defined above) as many times as possible. The more often it can experience an episode, the easier it is for a reinforcement learning algorithm to learn -- similar to how a human improves with more practice.
 
-Pathmind will attempt to fit as many episodes as possible into each experiment as shown in the diagram below. The small grey boxes represent your AnyLogic simulation.
+NativeRL will attempt to fit as many episodes as possible into each experiment as shown in the diagram below. The small grey boxes represent your AnyLogic simulation.
 
-To audit how many episodes Pathmind is using for training, simply mouse over the training graph. A box will appear that displays the episode count at that particular training iteration. The larger the episode count, the more experience the model accumulated.
+![anylogic_3](images/training_configuration/anylogic_3.png)
+
+To audit how many episodes are used for training, simply inspect your experiment's `progress.csv` (`work` -> `PPO` -> Click into any experiment folder). The larger the episode count, the more experience the model accumulated.
 
 # Key Takeaways
 

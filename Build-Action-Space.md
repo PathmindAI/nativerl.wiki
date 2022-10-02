@@ -1,4 +1,4 @@
-Here, you'll learn how to set up your model to translate the action decisions into a format that your AnyLogic model can interpret. We'll explain what that means below.
+Here, you'll learn how to set up your model to translate action decisions from RL into a format that your AnyLogic model can interpret. We'll explain what that means below.
 
 ## Step 1
 
@@ -24,8 +24,8 @@ First, ensure that `Just action (returns nothing)` radio button is selected.
 
 Then inside "Arguments"...
 
-* Set the Name to action.
-* Set the Type to whichever data type you had specified in Pathmind Helper. In this case, it was an int[].
+* Set the **Name** to action.
+* Set the **Type** to whichever data type you had specified in Pathmind Helper. In this case, it was an int[].
 
 ## Step 3
 
@@ -37,4 +37,4 @@ Write your `doAction` function. Your `doAction` function will accept an argument
 * Action returns [5, 2]  - Agent 0 to do action 5 and Agent 1 to do action 2. 
 etc. etc.
 
-The job of doAction is to map this number into something that AnyLogic can interpret. Finally, you can audit your doAction by following the instructions [here](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode).
+The job of `doAction` is to map this number into something that AnyLogic can interpret. Finally, you can audit your doAction by following the instructions [here](https://github.com/PathmindAI/nativerl/wiki/Pathmind-Helper-Debug-Mode).
