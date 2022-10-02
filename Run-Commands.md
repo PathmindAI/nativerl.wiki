@@ -1,5 +1,7 @@
 ## Commands
 
+To initiate training, you must set the following environment variables before commencing training. This step must be repeated everything you train a brand new RL policy.
+
 **Set Java Paths**
 ```
 export JAVA_HOME=`pwd`/jdk8u222-b10
@@ -16,36 +18,36 @@ source conda/bin/activate
 
 **Training Configuration**
 ```
-export REWARD_TERMS_SNIPPET='rewardTermsRaw[0] = after.goalReached * 0.1;'
-export MAX_TIME_IN_SEC='43200'
-export NUM_SAMPLES='4'
-export MAX_ITERATIONS='500'
+export REWARD_TERMS_SNIPPET='rewardTermsRaw[0] = after.goalReached * 0.1;' // Set your reward function here
+export MAX_TIME_IN_SEC='43200' // Max training time (default is 43200 or 12 hours)
+export NUM_SAMPLES='4' // Parallel trials. We recommend 4.
+export MAX_ITERATIONS='500' // Max iterations (500 is usually sufficient)
 export CHECKPOINT_FREQUENCY='25'
 export RESUME=${RESUME:='false'}
 export USER_LOG='true'
-export SCHEDULER='PBT'
+export SCHEDULER='PBT' // https://www.deepmind.com/blog/population-based-training-of-neural-networks
 export EPISODE_REWARD_RANGE='0.01'
 ```
 
 **Compute Configuration**
 ```
-export NUM_WORKERS='1' 
-export NUM_CPUS='1'
+export NUM_WORKERS='1' // If you have additional CPU cores, we recommend setting this to 3 or 4.
+export NUM_CPUS='1' // Doesn't do much so keep this at 1.
 ```
 
 **Simulation Configuration**
 ```
-export MAIN_AGENT='Main'
-export EXPERIMENT_CLASS='Simulation'
+export MAIN_AGENT='Main' // The name of your main agent (typically "Main")
+export EXPERIMENT_CLASS='Simulation' // The name of your simulation agent (typically "Simulation")
 export EXPERIMENT_TYPE='Simulation'
 export MAX_MEMORY_IN_MB='4096'
 ```
 
 **RL Configuration**
 ```
-export MULTIAGENT='false'
+export MULTIAGENT='false' // Set to 'true' for multi-agent
 export FREEZING='false'
-export ACTIONMASKS='false'
+export ACTIONMASKS='false' // Set to 'true' if you are using action masking
 export TRAIN_BATCH_MODE='complete_episodes'
 export NUM_HIDDEN_NODES='256'
 export NUM_HIDDEN_LAYERS='2'
@@ -78,16 +80,15 @@ export MAX_ITERATIONS='500' // 500 training iterations
 
 **Early Stopping Criteria**
 
-To minimize wasted training time, NativeRL has a built-in early stopping mechanism. There are many stopping criteria but I would only focus on the below for now. 
+To minimize wasted training time, NativeRL has a built-in early stopping mechanism. There are many stopping criteria, but I would only focus on the below for now. 
 ```
 export EPISODE_REWARD_RANGE='0.01' // Stop if reward doesn't change by more than 1% over 75 iterations
 ```
 
 **Compute**
 
-The three settings below are immensely important. They basically dictate how much “experience” we are giving the RL policy throughout training. The more the better but obviously, we are limited by compute.
+The three settings below are immensely important. They basically dictate how much “experience” we are giving the RL policy in each training iteration. The more the better but, we are limited by compute.
 ```
-export NUM_CPUS='1' // More CPUs makes training faster
-export NUM_WORKERS='1' // More workers means more parallel AnyLogic simulation runs (i.e. episodes)
+export NUM_WORKERS='4' // More workers means more parallel AnyLogic simulation runs (i.e. episodes)
 export NUM_SAMPLES='4' // Read Population-Based Training to learn this one
 ```

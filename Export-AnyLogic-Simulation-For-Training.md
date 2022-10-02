@@ -4,7 +4,7 @@ Export your AnyLogic simulation as a standalone Java application (instructions [
 
 ## Step 2
 
-Move the following simulation files to your work directory.
+Drag and drop the following AnyLogic simulation files to your `work` directory.
 
 * model.jar
 * lib folder
