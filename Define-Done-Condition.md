@@ -1,4 +1,4 @@
-Done sets the length of your simulation. In reinforcement learning terminology, the length of your simulation is also known as an "episode" (more details [here]()).
+Done sets the length of your simulation. In reinforcement learning terminology, the length of your simulation is also known as an "episode" (more details [here](https://github.com/PathmindAI/nativerl/wiki/Configuring-NativeRL-in-Your-AnyLogic-Simulation)).
 
 By default, Pathmind automatically ends an episode when your simulation is finished. In AnyLogic terminology, this is when `getEngine().getState() == Engine.State.FINISHED`.
 

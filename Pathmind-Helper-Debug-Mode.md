@@ -1,16 +1,16 @@
-Before exporting to Pathmind, it's helpful to confirm that the data passed to the Pathmind Helper is valid. This is critical to obtain a well-trained policy.
+Before training your RL policy, it's helpful to confirm that the data passed to the NativeRL is valid. This is critical to obtain a well-trained policy.
 
 ## Printing Debug Information 
 
-Inside the Pathmind Helper properties, select "Debug Mode" to print to console.
+Inside the PathmindHelper properties, select "Debug Mode" to print to console.
 
-[screenshot]
+![debug_mode_0](images/training_configuration/debug_mode_0.png)
 
 From there, run your AnyLogic simulation and open up the AnyLogic console.
 
-[screenshot]
+![debug_mode_1](images/training_configuration/debug_mode_1.png)
 
-Inside the console, the Pathmind Helper will print the following information each time an agent performs an action. Inspect this to troubleshoot errors in your simulation. 
+Inside the console, the PathmindHelper will print the following information each time an agent performs an action. Inspect this to troubleshoot errors in your simulation. 
 
 ```
 Pathmind:
